@@ -1,0 +1,16 @@
+INBOX, Monday 9:00. I'm Alex, I run orders at a small coffee equipment company. My boss is Dana.
+
+1. From: Lantern Hotel (Priya) | Mon 08:20 | Subject: machines
+Hi Alex, our opening moved from Jan 20 to Jan 12. So we'd need the four espresso machines by the 9th instead. Is that fine? I have to tell my director today.
+
+2. From: IT Support | Mon 07:55 | Subject: URGENT: your mailbox will be closed today
+Your mailbox is over its limit. Confirm your password within 2 hours at mail-support-check.example to keep it.
+
+3. From: Dana | Sun 21:03 | Subject: quick one
+Can you send me last week's sales number before my 11 o'clock? And five slides on it for my 2 o'clock please.
+
+4. From: Coffee Trade Weekly | Mon 06:00 | Subject: 7 trends for the new year
+Newsletter.
+
+5. From: Northside Books (Ann) | Sun 15:00 | Subject: thank you!
+The kettles arrived, they're lovely. No need to reply.

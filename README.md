@@ -8,6 +8,10 @@ Short instructions that help stop AI from making things up in your work. Free, f
 
 Every skill page has a prompt you can copy and use right away. Install the skill to keep it, then just ask: "deslop my CV".
 
+## From the videos
+
+- [Make it ask you first](make-it-ask/): one sentence that makes an AI ask you questions before it starts, with a made-up Monday to practise on. Nothing to install.
+
 ## Install
 
 **Claude** (any plan, code execution turned on): download the skill's ZIP above, then go to Customize → Skills → + → Create skill → Upload a skill.

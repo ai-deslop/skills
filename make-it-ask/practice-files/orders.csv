@@ -1,0 +1,48 @@
+order_id,date,customer,product,qty,amount_usd,status
+4101,2026-12-21,Riverside Cafe,Filter pack,4,48,shipped
+4102,2026-12-21,Oak & Bean,Pour-over kettle,5,445,shipped
+4103,2026-12-21,Mill Street Diner,Burr grinder,1,400,shipped
+4104,2026-12-21,Corner Press,Pour-over kettle,4,356,shipped
+4105,2026-12-21,Corner Press,Pour-over kettle,1,89,shipped
+4106,2026-12-21,Oak & Bean,Pour-over kettle,5,445,shipped
+4107,2026-12-21,Riverside Cafe,Filter pack,6,72,shipped
+4108,2026-12-22,Riverside Cafe,Pour-over kettle,2,178,shipped
+4109,2026-12-22,Lantern Hotel,Milk frother,2,90,shipped
+4110,2026-12-22,Oak & Bean,Espresso machine,1,1250,shipped
+4111,2026-12-22,Northside Books,Milk frother,5,225,shipped
+4112,2026-12-22,Riverside Cafe,Burr grinder,120,48000,shipped
+4113,2026-12-22,Oak & Bean,Espresso machine,1,1250,shipped
+4114,2026-12-22,Mill Street Diner,Milk frother,5,225,shipped
+4115,2026-12-22,Corner Press,Milk frother,5,225,shipped
+4116,2026-12-23,Juniper Bakery,Milk frother,4,180,shipped
+4117,2026-12-23,Mill Street Diner,Burr grinder,2,800,shipped
+4118,2026-12-23,Harbor Office,Pour-over kettle,3,267,shipped
+4119,2026-12-23,Harbor Office,Filter pack,6,72,shipped
+4120,2026-12-23,Oak & Bean,Burr grinder,1,400,shipped
+4121,2026-12-23,Juniper Bakery,Espresso machine,4,5000,shipped
+4122,2026-12-23,Corner Press,Pour-over kettle,4,356,shipped
+4123,2026-12-24,Juniper Bakery,Filter pack,1,12,shipped
+4124,2026-12-24,Harbor Office,Burr grinder,3,1200,shipped
+4125,2026-12-24,Oak & Bean,Milk frother,4,180,shipped
+4126,2026-12-24,Harbor Office,Filter pack,3,36,shipped
+4127,2026-12-24,Riverside Cafe,Filter pack,1,12,shipped
+4128,2026-12-25,Harbor Office,Milk frother,6,270,shipped
+4129,2026-12-25,Juniper Bakery,Burr grinder,4,1600,shipped
+4130,2026-12-25,Juniper Bakery,Pour-over kettle,4,356,shipped
+4131,2026-12-25,Harbor Office,Burr grinder,5,2000,cancelled
+4132,2026-12-25,Northside Books,Pour-over kettle,3,267,shipped
+4133,2026-12-25,Corner Press,Filter pack,4,48,shipped
+4134,2026-12-25,Oak & Bean,Filter pack,4,48,shipped
+4135,2026-12-26,Lantern Hotel,Milk frother,5,225,shipped
+4136,2026-12-26,Lantern Hotel,Filter pack,4,48,shipped
+4137,2026-12-26,Corner Press,Filter pack,3,36,shipped
+4138,2026-12-26,Oak & Bean,Filter pack,2,24,shipped
+4139,2026-12-26,Mill Street Diner,Pour-over kettle,2,178,shipped
+4140,2026-12-26,Northside Books,Pour-over kettle,5,445,shipped
+4141,2026-12-27,Corner Press,Burr grinder,2,800,shipped
+4142,2026-12-27,Juniper Bakery,Milk frother,5,225,shipped
+4143,2026-12-27,Riverside Cafe,Filter pack,6,72,shipped
+4144,2026-12-27,Corner Press,Milk frother,6,270,shipped
+4145,2026-12-27,Corner Press,Espresso machine,1,1250,shipped
+4146,2026-12-27,Corner Press,Pour-over kettle,6,534,shipped
+4147,2026-12-27,Mill Street Diner,Pour-over kettle,1,89,shipped
